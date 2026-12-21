@@ -1,3 +1,3 @@
-# ftds-learning-materials.github.io
+# FTDS Learning Materials
 
 - [SQL Terminologies](sql-term/)
